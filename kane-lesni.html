@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+
+<header>Káně lesní</header>
+<link rel="stylesheet" href="style.css">
+<style>
+    .accordion, .sub-accordion {
+        cursor: pointer;
+        padding: 10px;
+        border: none;
+        background: #e0f2ff;
+        margin-top: 5px;
+        width: 100%;
+        text-align: left;
+        font-size: 1.1em; 
+    }
+ 
+    .panel, .sub-panel {display: none;
+        padding: 10px;
+        background: #f6fcff;
+        border-left: 2px solid #0099ff;
+        margin-bottom: 5px;
+    }
+ 
+    .sub-accordion {
+        background: none;
+        color: #0077cc;
+        text-align: left;
+        font-weight: bold;
+    }
+ 
+    .bird-card p {
+        font-size: 1em;
+        line-height: 1.5;
+    }
+</style>
+</head>
+<body>
+ 
+<title>Káně lesní</title>
+ 
+<nav>
+<a href="index.html">Domů</a>
+<a href="kane-lesni.html">Káně lesní</a>
+<a href="lednacek-ricni.html">Ledňáček říční</a>
+<a href="kos-cerny.html">Kos černý</a>
+<a href="volavka-popelava.html">Volavka popelavá</a>
+</nav>
+ 
+<div class="container">
+<div class="bird-card">
+<h2>Káně lesní</h2>
+
+ 
+    <img src="https://www.chovzvirat.cz/temp/images/zvirata/kane-lesni_koh33iv-1000-1000.webp" alt="káně letí"class="bird-image">
+ 
+ 
+ 
+ 
+        <p>
+            Káně lesní je nejhojnější dravec v ČR. Často jej vidíme sedět na stromech
+            nebo na sloupech podél cest, odkud vyhlíží kořist.
+</p>
+<p>
+            V letu ji poznáte podle širokých křídel a vějířovitého ocasu.
+            Typické je její pomalé kroužení, při kterém hledá kořist.
+</p>
+</div>
+ 
+    <main>
+<button class="accordion" tabindex="0">Káně lesní</button>
+<div class="panel">
+ 
+            <button class="sub-accordion" tabindex="0">Potrava</button>
+<div class="sub-panel">
+<p>Káně lesní se živí převážně hraboši a malými savci, nepohrdne však ani hmyzem nebo mršinou.</p>
+</div>
+ 
+            <button class="sub-accordion" tabindex="0">Rozmnožování</button>
+<div class="sub-panel">
+<p>Hnízdí na stromech, většinou v lesích a parcích. Samice snáší zpravidla 2–4 vejce, která samec i samice střeží.</p>
+</div>
+ 
+            <button class="sub-accordion" tabindex="0">Výskyt</button>
+<div class="sub-panel">
+<p>Rozšířená po celé Evropě, Asii a severní Africe. V ČR je hojně k vidění ve volné krajině i u měst.</p>
+</div>
+ 
+        </div>
+</main>
+</div>
+ 
+<script>
+    const mainAccordion = document.querySelector('.accordion');
+    const mainPanel = mainAccordion.nextElementSibling;
+ 
+    mainAccordion.addEventListener('click', function() {
+        mainPanel.style.display = mainPanel.style.display === 'block' ? 'none' : 'block';
+    });
+ 
+    // Automatické otevření hlavního panelu
+    mainPanel.style.display = 'block';
+ 
+    document.querySelectorAll('.sub-accordion').forEach(btn => {
+        btn.addEventListener('click', function() {
+            const content = this.nextElementSibling;
+            content.style.display = content.style.display === 'block' ? 'none' : 'block';
+        });
+    });
+</script>
+ 
+</body>
+</html>

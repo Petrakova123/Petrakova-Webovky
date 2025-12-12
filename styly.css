@@ -1,0 +1,110 @@
+body {
+ 
+    margin: 0;
+ 
+    font-family: Arial, sans-serif;
+ 
+    background: #f2f7fa;
+ 
+    color: #333;
+ 
+    line-height: 1.6;
+ 
+}
+
+header {
+ 
+    background: #4a7bb7;
+ 
+    color: white;
+ 
+    padding: 20px;
+ 
+    text-align: center;
+ 
+    font-size: 28px;
+ 
+    letter-spacing: 1px;
+ 
+}
+
+nav {
+ 
+    background: #e3eef7;
+ 
+    padding: 15px;
+ 
+    text-align: center;
+ 
+}
+
+nav a {
+ 
+    margin: 0 15px;
+ 
+    color: #2c5d89;
+ 
+    text-decoration: none;
+ 
+    font-weight: bold;
+ 
+    font-size: 18px;
+ 
+}
+
+nav a:hover {
+ 
+    text-decoration: underline;
+ 
+}
+
+.container {
+ 
+    width: 80%;
+ 
+    margin: auto;
+ 
+    padding: 20px;
+ 
+}
+
+.bird-card {
+ 
+    background: white;
+ 
+    border-radius: 10px;
+ 
+    padding: 20px;
+ 
+    margin: 25px 0;
+ 
+    box-shadow: 0 2px 7px rgba(0,0,0,0.1);
+ 
+}
+
+h2 {
+ 
+    color: #2c5d89;
+ 
+}
+
+a {
+ 
+    color: #2c5d89;
+ 
+}
+ 
+.bird-photo {
+ 
+    width: 100%;
+ 
+    border-radius: 10px;
+ 
+    margin-top: 20px;
+ 
+    display: block;
+ 
+}
+ 
+ 
+ 

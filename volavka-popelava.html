@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<title>Volavka popelavá</title>
+<link rel="stylesheet" href="style.css">
+<style>
+    
+    .accordion, .sub-accordion {
+        cursor: pointer;
+        padding: 10px;
+        border: none;
+        background: #e0f2ff;
+        margin-top: 5px;
+        width: 100%;
+        text-align: left;
+        font-size: 1.1em;
+    }
+ 
+    .panel, .sub-panel {
+        display: none;
+        padding: 10px;
+        background: #f6fcff;
+        border-left: 2px solid #0099ff;
+        margin-bottom: 5px;
+    }
+ 
+    .sub-accordion {
+        background: none;
+        color: #0077cc;
+        text-align: left;
+        font-weight: bold;
+    }
+ 
+    .bird-card p {
+        font-size: 1em;
+        line-height: 1.5;
+    }
+</style>
+</head>
+<body>
+ 
+<header>Volavka popelavá</header>
+ 
+<nav>
+<a href="index.html">Domů</a>
+<a href="kane-lesni.html">Káně lesní</a>
+<a href="lednacek-ricni.html">Ledňáček říční</a>
+<a href="kos-cerny.html">Kos černý</a>
+<a href="volavka-popelava.html">Volavka popelavá</a>
+</nav>
+ 
+<div class="container">
+<div class="bird-card">
+<h2>Volavka popelavá</h2>
+ 
+ 
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Ardea_cinerea_5_%28Marek_Szczepanek%29.jpg" alt="volavka na lovu"class="bird-image">
+ 
+        <p>
+            Volavka popelavá je vysoký a elegantní vodní pták s dlouhýma nohama a dlouhým krkem.
+            Vyskytuje se u rybníků, řek, potoků a mokřadů.
+            Živí se rybami, obojživelníky a malými vodními živočichy.
+</p>
+<p>
+            Je známá svým pomalým, klidným letem a typickým stočením krku do tvaru „S“.
+            Hnízdí vysoko na stromech v koloniích nazývaných heronie.
+</p>
+</div>
+ 
+    <main>
+<button class="accordion" tabindex="0">Volavka popelavá</button>
+<div class="panel">
+ 
+            <button class="sub-accordion" tabindex="0">Potrava</button>
+<div class="sub-panel">
+<p>Volavka se živí hlavně rybami, obojživelníky, hmyzem a malými vodními živočichy.</p>
+</div>
+ 
+            <button class="sub-accordion" tabindex="0">Rozmnožování</button>
+<div class="sub-panel">
+<p>Hnízdí vysoko na stromech ve velkých koloniích – tzv. heroniích, kde samice snáší zpravidla 3–5 vajec.</p>
+</div>
+ 
+            <button class="sub-accordion" tabindex="0">Výskyt</button>
+<div class="sub-panel">
+<p>Vyskytuje se po celé Evropě, Asii a částech Afriky, zejména u stojatých a tekoucích vod.</p>
+</div>
+ 
+        </div>
+</main>
+</div>
+ 
+<script>
+    const mainAccordion = document.querySelector('.accordion');
+    const mainPanel = mainAccordion.nextElementSibling;
+    mainAccordion.addEventListener('click', function() {
+        mainPanel.style.display = mainPanel.style.display === 'block' ? 'none' : 'block';
+    });
+ 
+    // Automatické otevření hlavního panelu
+    mainPanel.style.display = 'block';
+ 
+    document.querySelectorAll('.sub-accordion').forEach(btn => {
+        btn.addEventListener('click', function() {
+            const content = this.nextElementSibling;
+            content.style.display = content.style.display === 'block' ? 'none' : 'block';
+        });
+    });
+</script>
+ 
+</body>
+</html>

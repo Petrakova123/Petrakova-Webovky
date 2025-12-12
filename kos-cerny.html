@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<title>Kos černý</title>
+<link rel="stylesheet" href="style.css">
+<style>
+    /* Stejný styl jako u ostatních ptáků */
+    .accordion, .sub-accordion {
+        cursor: pointer;
+        padding: 10px;
+        border: none;
+        background: #e0f2ff;
+        margin-top: 5px;
+        width: 100%;
+        text-align: left;
+        font-size: 1.1em;
+    }
+ 
+    .panel, .sub-panel {
+        display: none;
+        padding: 10px;
+        background: #f6fcff;
+        border-left: 2px solid #0099ff;
+        margin-bottom: 5px;
+    }
+ 
+    .sub-accordion {
+        background: none;
+        color: #0077cc;
+        text-align: left;
+        font-weight: bold;
+    }
+ 
+    .bird-card p {
+        font-size: 1em;
+        line-height: 1.5;
+    }
+</style>
+</head>
+<body>
+ 
+<header>Kos černý</header>
+ 
+<nav>
+<a href="index.html">Domů</a>
+<a href="kane-lesni.html">Káně lesní</a>
+<a href="lednacek-ricni.html">Ledňáček říční</a>
+<a href="kos-cerny.html">Kos černý</a>
+<a href="volavka-popelava.html">Volavka popelavá</a>
+</nav>
+ 
+<div class="container">
+<div class="bird-card">
+<h2>Kos černý</h2>
+ 
+<img src= "https://img.ihned.cz/attachment.php/840/72806840/FAlj0KdomT9H7U6Jez8nBIphkasrtEbG/shutterstock_1040626930.jpg%22 alt="kos s žížalou" class="bird-image">
+ 
+        <p>
+            Kos černý je jedním z nejznámějších pěvců. Samec má černé peří a jasně žlutý zobák,
+            zatímco samice je hnědá.
+</p>
+<p>
+            Kosi si staví hnízda v keřích, na stromech, často i v zahradách. Mají krásná vajíčka, černomodrá.
+            Často je slyšíme zpívat brzy ráno či při západu slunce.
+</p>
+</div>
+ 
+    <main>
+<button class="accordion" tabindex="0">Kos černý</button>
+<div class="panel">
+ 
+            <button class="sub-accordion" tabindex="0">Potrava</button>
+<div class="sub-panel">
+<p>Kos černý se živí převážně hmyzem, červy, bobulemi a drobným ovocem.</p>
+</div>
+ 
+            <button class="sub-accordion" tabindex="0">Rozmnožování</button>
+<div class="sub-panel">
+<p>Hnízdí v keřích a stromech, samice snáší 4–6 vajec. Oba rodiče se podílejí na péči o mláďata.</p>
+</div>
+ 
+            <button class="sub-accordion" tabindex="0">Výskyt</button>
+<div class="sub-panel">
+<p>Vyskytuje se po celé Evropě a Asii. V ČR je běžný ve městech, parcích i lesích.</p>
+</div>
+ 
+        </div>
+</main>
+</div>
+ 
+<script>
+    const mainAccordion = document.querySelector('.accordion');
+    const mainPanel = mainAccordion.nextElementSibling;
+ 
+    mainAccordion.addEventListener('click', function() {
+        mainPanel.style.display = mainPanel.style.display === 'block' ? 'none' : 'block';
+    });
+ 
+    mainPanel.style.display = 'block';
+ 
+    document.querySelectorAll('.sub-accordion').forEach(btn => {
+        btn.addEventListener('click', function() {
+            const content = this.nextElementSibling;
+            content.style.display = content.style.display === 'block' ? 'none' : 'block';
+        });
+    });
+</script>
+ 
+</body>
+</html>
